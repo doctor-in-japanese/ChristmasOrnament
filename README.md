@@ -1,5 +1,5 @@
 # ChristmasOrnament
-This is a 555 LED Chaser that flashes 10 LEDs in a sequence. It uses a 4017 to drive the LEDS. It's an ornament to hang up on your Christmas tree, and is custom made in KiCad, using a Happy Birthday Message and a Christmas hamster!
+This is a 555 LED Chaser that flashes 10 LEDs in a sequence. It uses a 4017 to drive the LEDS. It's an ornament to hang up on your Christmas tree, and is custom made in KiCad, using a Happy Holidays Message and a Christmas hamster!
 
 3D render of PCB:
 https://cdn.hackclub.com/01a296de-6a45-79a5-aa58-c07b4bfe52dd/Screenshot%202026-12-20%20203119.png
