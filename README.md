@@ -15,8 +15,8 @@ https://cdn.hackclub.com/01a296dd-299e-7d0c-a2ed-d6656b7b4341/Screenshot%202026-
  - 1 470 ohm resistor
  - 1 1K Resistor
  - 1 555 timer
- - 1 4017 io expander
+ - 1 4017 io expander 
  - 1 50k ohm potentiometer
- - 1 polarized capacitor
+ - 1 polarized capacitor -
  - 1 unpolarized capacitor
-
+ - 1 01x02 connector socket
